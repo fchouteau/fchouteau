@@ -1,4 +1,4 @@
-### Hello there 👋, I'm **Florient CHOUTEAU**
+### Hello there 👋, I'm **Florient**
 
 <h3><b>About me</b></h3>
 
